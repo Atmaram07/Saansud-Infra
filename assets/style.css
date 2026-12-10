@@ -122,3 +122,10 @@ body{background:#fff;color:#152235}.topline,.dark-section,.footer{background:#10
 
 /* Mobile contact buttons: keep Call and WhatsApp clear of the enquiry bar */
 @media(max-width:760px){.floating-contact{left:14px;right:14px;bottom:calc(76px + env(safe-area-inset-bottom));z-index:60;display:flex;gap:8px}.floating-contact a{flex:1;min-width:0;text-align:center;padding:13px 10px;font-size:11px}.mobile-contact-cta{z-index:50}}
+
+
+/* Icons inside the floating Call and WhatsApp actions */
+.floating-contact a{display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.floating-contact .contact-icon{width:17px;height:17px;flex:0 0 17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.floating-contact .whatsapp-icon{fill:currentColor;stroke:none;width:18px;height:18px;flex-basis:18px}
+@media(max-width:760px){.floating-contact a{gap:7px}.floating-contact .contact-icon{width:16px;height:16px;flex-basis:16px}}
