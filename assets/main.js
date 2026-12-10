@@ -1,4 +1,4 @@
-const boot=()=>document.addEventListener("DOMContentLoaded",()=>{
+const init=()=>{
  const cfg=window.SAANSUD_CONFIG||{whatsappNumber:"919237384005",callNumber:"919237384023",ga4MeasurementId:"",googleSiteVerification:""};
  const digits=v=>(v||"").replace(/\D/g,"");
  const wa=digits(cfg.whatsappNumber),phone=digits(cfg.callNumber);
@@ -23,5 +23,6 @@ const boot=()=>document.addEventListener("DOMContentLoaded",()=>{
  if(!location.pathname.endsWith("index.html")&&location.pathname!=="/"&&!document.querySelector(".breadcrumb")){const main=document.querySelector("main"),hero=main&&main.querySelector(".page-hero");if(main&&hero){const crumb=document.createElement("div");crumb.className="container breadcrumb";const label=document.title.split("|")[0].trim();crumb.innerHTML='<a href="index.html">Home</a><span>›</span><span>'+label.replace(/[<>&"]/g,"")+'</span>';main.insertBefore(crumb,hero);}}
  const navLinks=document.querySelector(".nav");if(navLinks){[["careers.html","Careers"],["licences.html","RERA / Licences"],["faqs.html","FAQs"]].forEach(([href,label])=>{if(!navLinks.querySelector('a[href="'+href+'"]')){const a=document.createElement("a");a.href=href;a.textContent=label;navLinks.appendChild(a);}});}
  document.querySelectorAll(".footer-top").forEach(footer=>{const col=footer.children[1];if(col){[["careers.html","Careers"],["licences.html","RERA / Licences"],["faqs.html","FAQs"]].forEach(([href,label])=>{if(!col.querySelector('a[href="'+href+'"]')){const a=document.createElement("a");a.href=href;a.textContent=label;col.appendChild(a);}});}});
-});
+};
+const boot=()=>{if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",init,{once:true});}else{init();}};
 if(window.SAANSUD_CONFIG){boot();}else{const config=document.createElement("script");config.src="assets/site-config.js";config.onload=boot;config.onerror=boot;document.head.appendChild(config);}
