@@ -118,3 +118,7 @@ body{background:#fff;color:#152235}.topline,.dark-section,.footer{background:#10
 .breadcrumb{display:flex;gap:9px;align-items:center;padding:14px 0 10px;font-size:10px;color:#748092}.breadcrumb a{color:#F04B00;font-weight:800}
 .audit-section{padding:76px 0}.audit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.audit-card{background:#fff;border:1px solid #dce1e7;border-top:3px solid #F04B00;padding:24px}.audit-card h3{font-size:18px;text-transform:uppercase}.audit-card p{font-size:13px;color:#667181;line-height:1.8}.faq-list{border-top:1px solid #dce1e7}.faq-list details{border-bottom:1px solid #dce1e7;padding:18px 0}.faq-list summary{cursor:pointer;font-weight:800;color:#152235}.faq-list details p{max-width:780px;color:#667181;line-height:1.8}.case-meta{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.case-meta span{font-size:10px;padding:6px 9px;background:#f3f5f7;color:#536174}
 @media(max-width:760px){.audit-grid{grid-template-columns:1fr}.floating-contact{right:10px;bottom:70px}.floating-contact a{padding:12px 13px;font-size:9px}.breadcrumb{padding:12px 0}}
+
+
+/* Mobile contact buttons: keep Call and WhatsApp clear of the enquiry bar */
+@media(max-width:760px){.floating-contact{left:14px;right:14px;bottom:calc(76px + env(safe-area-inset-bottom));z-index:60;display:flex;gap:8px}.floating-contact a{flex:1;min-width:0;text-align:center;padding:13px 10px;font-size:11px}.mobile-contact-cta{z-index:50}}
