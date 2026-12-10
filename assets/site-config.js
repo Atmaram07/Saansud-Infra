@@ -1,1 +1,1 @@
-window.SAANSUD_CONFIG = { whatsappNumber: "919237384005", callNumber: "919237384023", ga4MeasurementId: "", googleSiteVerification: "" };
+window.SAANSUD_CONFIG = { whatsappNumber: "919237384005", callNumber: "919237384005", ga4MeasurementId: "", googleSiteVerification: "" };
