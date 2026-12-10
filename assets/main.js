@@ -1,4 +1,4 @@
-document.addEventListener("DOMContentLoaded",()=>{
+const boot=()=>document.addEventListener("DOMContentLoaded",()=>{
  const cfg=window.SAANSUD_CONFIG||{whatsappNumber:"919237384005",callNumber:"919237384023",ga4MeasurementId:"",googleSiteVerification:""};
  const digits=v=>(v||"").replace(/\D/g,"");
  const wa=digits(cfg.whatsappNumber),phone=digits(cfg.callNumber);
@@ -24,3 +24,4 @@ document.addEventListener("DOMContentLoaded",()=>{
  const navLinks=document.querySelector(".nav");if(navLinks){[["careers.html","Careers"],["licences.html","RERA / Licences"],["faqs.html","FAQs"]].forEach(([href,label])=>{if(!navLinks.querySelector('a[href="'+href+'"]')){const a=document.createElement("a");a.href=href;a.textContent=label;navLinks.appendChild(a);}});}
  document.querySelectorAll(".footer-top").forEach(footer=>{const col=footer.children[1];if(col){[["careers.html","Careers"],["licences.html","RERA / Licences"],["faqs.html","FAQs"]].forEach(([href,label])=>{if(!col.querySelector('a[href="'+href+'"]')){const a=document.createElement("a");a.href=href;a.textContent=label;col.appendChild(a);}});}});
 });
+if(window.SAANSUD_CONFIG){boot();}else{const config=document.createElement("script");config.src="assets/site-config.js";config.onload=boot;config.onerror=boot;document.head.appendChild(config);}
